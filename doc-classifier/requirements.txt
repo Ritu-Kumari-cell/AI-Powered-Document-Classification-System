@@ -1,0 +1,15 @@
+torch
+torchvision
+scikit-learn
+pillow
+numpy
+pytesseract
+joblib
+fastapi
+uvicorn
+python-multipart
+pymupdf
+httpx
+rapidocr
+onnxruntime
+pytest
