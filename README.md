@@ -2,7 +2,6 @@
 
 A web application that identifies Aadhaar cards, PAN cards and marksheets from uploaded files. It returns a confidence score, flags doubtful results for manual review, and offers a documented FastAPI backend.
 
-![Result page](docs/ui-result.png)
 
 ---
 
